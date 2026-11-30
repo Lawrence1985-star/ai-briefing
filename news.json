@@ -1,13 +1,17 @@
 {
-  "updated": "27.11.2026",
+  "updated": "30.11.2026",
   "categories": [
-    { "id": "models", "title": "Neue Modelle & Capabilities", "items": [] },
+    { "id": "models", "title": "Neue Modelle & Capabilities", "items": [
+      { "title": "DeepSeek schiebt neues V4-Pro-Update nach", "source": "LLM Gateway (Release-Tracker)", "date": "27.11.2026", "image": "", "teaser": "DeepSeek hat laut Release-Tracker am 27.11. einen neuen Snapshot seines Spitzenmodells V4 Pro bereitgestellt.", "more": "Es ist der jüngste Eintrag im November-Tracker und damit das aktuellste grössere Modell-Update der Woche. Details zu Benchmarks liegen bisher nur aus Sekundärquellen vor. Für Nutzer der DeepSeek-API lohnt ein Blick auf die Modell-Liste, da neue Snapshots oft stillschweigend Standard werden.", "url": "https://llmgateway.io/timeline" }
+    ]},
     { "id": "agentic", "title": "Agentic AI & Tool Use", "items": [] },
     { "id": "devtools", "title": "Dev & Automatisierung", "items": [] },
     { "id": "marketing", "title": "Marketing-AI (Bild & Video)", "items": [
-      { "title": "Sand AI stellt Videomodell MAGI-2 mit Audio vor", "source": "note.com (0x__tom)", "date": "24.11.2026", "image": "", "teaser": "Sand AI hat MAGI-2 veröffentlicht, ein 480-Milliarden-Parameter-Modell, das Videos inklusive Ton erzeugt.", "more": "Im Image-to-Video-Ranking von Artificial Analysis liegt MAGI-2 laut Bericht etwa gleichauf mit Seedance 2.5, soll aber nur rund ein Siebtel kosten. Für Marketing-Teams wäre das eine günstige Option für vertonte Kurzvideos. Die Angaben stammen bisher aus einer einzelnen Quelle und sollten vor dem Einsatz geprüft werden.", "url": "https://note.com/0x__tom/n/n9cd5aa41d76a" }
+      { "title": "Tencent veröffentlicht Hy3D 3.6 für 3D-Assets", "source": "LLM Gateway (Release-Tracker)", "date": "27.11.2026", "image": "", "teaser": "Tencent hat mit Hy3D 3.6 ein Update seines 3D-Generators vorgestellt, erstmals mit Reinforcement Learning trainiert.", "more": "Hy3D erzeugt 3D-Modelle aus Text oder Bildern und ist damit für Produktvisualisierung, Kampagnen-Assets und E-Commerce interessant. Das RL-Training soll Geometrie und Texturen sauberer machen. Damit wächst die Auswahl an Tools, die 3D-Inhalte ohne klassische Modellierung liefern.", "url": "https://llmgateway.io/timeline" }
     ]},
-    { "id": "regulation", "title": "Regulierung & Data Sovereignty", "items": [] },
+    { "id": "regulation", "title": "Regulierung & Data Sovereignty", "items": [
+      { "title": "AI Act: Schonfrist für GenAI-Anbieter endet am 2. Dezember", "source": "CMS Law", "date": "30.11.2026", "image": "", "teaser": "Durch den Digital Omnibus endet die Übergangsfrist für bereits vor August 2026 vermarktete generative KI-Systeme schon am 02.12.2026.", "more": "Der im Juli 2026 in Kraft getretene Digital Omnibus verschob zwar Hochrisiko-Pflichten, verkürzte aber die Schonfrist für GenAI-Bestandssysteme gegenüber dem ursprünglichen Vorschlag (Februar 2027). Ab Mittwoch müssen betroffene Anbieter die Transparenz- und Kennzeichnungspflichten erfüllen. Auch Schweizer Firmen, die KI im EU-Raum anbieten, sind betroffen.", "url": "https://cms.law/en/gbr/publication/the-eu-s-digital-omnibus-on-ai-what-the-provisional-agreement-really-changes" }
+    ]},
     { "id": "openweight", "title": "Open-Weight-Modelle", "items": [] }
   ]
 }
